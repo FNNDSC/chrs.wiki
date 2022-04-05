@@ -3,7 +3,7 @@ Here's how it's going:
 
 | Feature  | `chrs` | `caw` |
 |----------|--------|-------|
-| [login](https://github.com/FNNDSC/chrs/issues/1)      | :x: | :heavy_check_mark: |
+| [login](https://github.com/FNNDSC/chrs/issues/1)      | :heavy_check_mark: | :heavy_check_mark: |
 | upload     | :x: | :heavy_check_mark: |
 | download   | :x: | :heavy_check_mark: |
 | [pl-dircopy](hrs/issues/11)   | :x: | :heavy_check_mark: |
