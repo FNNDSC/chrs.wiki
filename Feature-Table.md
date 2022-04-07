@@ -13,4 +13,4 @@ Here's how it's going:
 | [pipeline search](https://github.com/FNNDSC/chrs/issues/8)   | :x: | :heavy_check_mark: |
 | [JSON output](https://github.com/FNNDSC/chrs/issues/5) | :x: | :x: |
 | [plugin register](https://github.com/FNNDSC/chrs/issues/10) | :x: | :x: |
-| [pipeline upload](https://github.com/FNNDSC/chrs/issues/12)   | :x: | :x: |
+| [pipeline upload](https://github.com/FNNDSC/chrs/issues/12)   | :heavy_check_mark: | :x: |
