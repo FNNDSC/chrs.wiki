@@ -9,7 +9,7 @@ Here's how it's going:
 | list files | :heavy_check_mark: | :x:                |
 | [pl-dircopy](hrs/issues/11)   | :x: | :heavy_check_mark: |
 | [plugin run](https://github.com/FNNDSC/chrs/issues/6)   | :x: | :x: |
-| [pipeline run](https://github.com/FNNDSC/chrs/issues/7)   | :x: | :heavy_check_mark: |
+| [pipeline run](https://github.com/FNNDSC/chrs/issues/7)   | :x: | :x: |
 | [plugin search](https://github.com/FNNDSC/chrs/issues/4)   | :x: | :x: |
 | [pipeline search](https://github.com/FNNDSC/chrs/issues/8)   | :x: | :heavy_check_mark: |
 | [JSON output](https://github.com/FNNDSC/chrs/issues/5) | :x: | :x: |
