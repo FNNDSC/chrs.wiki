@@ -7,7 +7,7 @@ Here's how it's going:
 | upload     | :heavy_check_mark: | :heavy_check_mark: |
 | download   | :heavy_check_mark: | :heavy_check_mark: |
 | list files | :heavy_check_mark: | :x:                |
-| [pl-dircopy](hrs/issues/11)   | :x: | :heavy_check_mark: |
+| [pl-dircopy](hrs/issues/11)   | :heavy_check_mark: | :heavy_check_mark: |
 | [plugin run](https://github.com/FNNDSC/chrs/issues/6)   | :x: | :x: |
 | [pipeline run](https://github.com/FNNDSC/chrs/issues/7)   | :x: | :x: |
 | [plugin search](https://github.com/FNNDSC/chrs/issues/4)   | :x: | :x: |
