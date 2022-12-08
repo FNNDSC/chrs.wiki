@@ -1,6 +1,8 @@
 Notes on future `chrs` subcommands to implement and what to name them.
 
 ```
+chrs info
+
 chrs feeds             list or search feeds
 chrs workon|cd         set the active feed
 chrs display           draws DAG of plugin instances
