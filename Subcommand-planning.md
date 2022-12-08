@@ -1,3 +1,5 @@
+Notes on future `chrs` subcommands to implement and what to name them.
+
 ```
 chrs feeds             list or search feeds
 chrs workon|cd         set the active feed
