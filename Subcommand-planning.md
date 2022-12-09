@@ -1,6 +1,8 @@
 Notes on future `chrs` subcommands to implement and what to name them.
 
 ```
+chrs login
+chrs logout
 chrs info
 
 chrs feeds             list or search feeds
